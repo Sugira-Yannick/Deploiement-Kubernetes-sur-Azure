@@ -79,7 +79,7 @@
     '#nx4{color:var(--tx);font:500 18px/1.7 Rajdhani,sans-serif;-webkit-font-smoothing:antialiased}',
     '#nx4 *{box-sizing:border-box}#nx4 h1{text-shadow:none!important}',
     /* contenu d'origine : neutralisation des habillages et reprise typographique */
-    '.nx-body :not(i):not([class*="fa-"]):not(pre *):not(svg *){font-family:inherit}.nx-body *{max-width:100%;text-shadow:none!important}.nx-body :where(div,span,section,article,header,p,li,td,h4,h5,h6,em,i,small,label,dd,dt):not(svg *){color:inherit!important}.nx-body{color:var(--tx)}',
+    '.nx-body :not(i):not([class*="fa-"]):not(pre *):not(svg *){font-family:inherit}.nx-body *:not(svg *){max-width:100%;text-shadow:none!important}.nx-body .mermaid svg{max-width:100%}.nx-body :where(div,span,section,article,header,p,li,td,h4,h5,h6,em,i,small,label,dd,dt):not(svg *){color:inherit!important}.nx-body{color:var(--tx)}',
     '.nx-body div:not(svg *),.nx-body section,.nx-body article{background:transparent!important;box-shadow:none!important;border-color:var(--ln)!important}',
     '.nx-body div:not(svg *)::before,.nx-body section::before,.nx-body article::before{background:none!important}',
     '.nx-body [class*="slide"]:not(svg *){height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;position:static!important;opacity:1!important;transform:none!important;visibility:visible!important}',
