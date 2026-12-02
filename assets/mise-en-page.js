@@ -1,10 +1,11 @@
 /* Mise en page commune : cours en plan de ligne, projets en dossier de planches. Le contenu de la page est conservé et seulement replacé. */
 (function () {
   var D = document, R = D.documentElement, B = D.body;
+  if (R.classList.contains('nx4')) return;
   var Z = ['#ef4444', '#f97316', '#eab308', '#22c55e', '#06b6d4', '#a855f7', '#4af2c8', '#ec4899'];
   var path = location.pathname.split('/').filter(Boolean);
   var repo = R.dataset.nxRepo || (location.hostname.endsWith('github.io') ? path[0] : path[path.length - 2]) || '';
-  var PROJ = /(Deploiement|Plateforme|Infrastructure-Active|REFONTE|Presentation|TELEMETRIE)/i.test(repo);
+  var PROJ = /(Deploiement|Plateforme|Infrastructure-Active|REFONTE|Presentation)/i.test(repo);
   var PORTAIL = 'https://sugira-yannick.github.io/Portail/', GH = 'https://github.com/Sugira-Yannick/' + repo;
   var EMO = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{20E3}\u{1F1E6}-\u{1F1FF}]/gu;
   function clean(t) { return (t || '').replace(EMO, '').replace(/\s+/g, ' ').trim(); }
