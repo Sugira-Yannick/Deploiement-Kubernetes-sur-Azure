@@ -56,3 +56,7 @@ kubectl scale deployment backend --replicas=3 -n tp-k8s
 index.html   rapport de TP (théorie, déploiement, tests, scaling)
 Images/      captures de chaque étape
 ```
+
+## Licence
+
+Documentation sous licence [CC BY-NC-SA 4.0](LICENSE).
